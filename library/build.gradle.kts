@@ -54,7 +54,7 @@ mavenPublishing {
         description = "A pure-Kotlin Android library template: zero runtime dependencies " +
             "(kotlin-stdlib only), shipped as an AAR."
         inceptionYear = "2026"
-        url = "https://github.com/auricvex/android-library-template"
+        url = "https://github.com/auricvex-labs/android-library-template"
         licenses {
             license {
                 name = "The Apache License, Version 2.0"
@@ -75,9 +75,9 @@ mavenPublishing {
             }
         }
         scm {
-            url = "https://github.com/auricvex/android-library-template"
-            connection = "scm:git:git://github.com/auricvex/android-library-template.git"
-            developerConnection = "scm:git:ssh://git@github.com/auricvex/android-library-template.git"
+            url = "https://github.com/auricvex-labs/android-library-template"
+            connection = "scm:git:git://github.com/auricvex-labs/android-library-template.git"
+            developerConnection = "scm:git:ssh://git@github.com/auricvex-labs/android-library-template.git"
         }
     }
     // Manual release: the deployment sits in the Central Portal until

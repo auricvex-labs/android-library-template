@@ -6,13 +6,13 @@ library has zero runtime dependencies (kotlin-stdlib only) and ships
 as an AAR.
 
 This is the library counterpart to
-[android-jetpack-compose-template](https://github.com/auricvex/android-jetpack-compose-template)
+[android-jetpack-compose-template](https://github.com/auricvex-labs/android-jetpack-compose-template)
 (for apps) and
-[rust-library-template](https://github.com/auricvex/rust-library-template)
+[rust-library-template](https://github.com/auricvex-labs/rust-library-template)
 (for pure Rust libraries). The example API mirrors the Rust template's
 `greet()` so the two feel familiar: `greet(name)` builds a `Greeting`,
 and `Greeter` is the stateful version of the same API. The sibling
-[android-uniffi-template](https://github.com/auricvex/android-uniffi-template)
+[android-uniffi-template](https://github.com/auricvex-labs/android-uniffi-template)
 is the same shape with a Rust core behind it; this template is the
 pure-Kotlin one.
 
@@ -39,7 +39,7 @@ Run `./scripts/check-prereqs.sh` to verify the host, or `just setup`.
 ## Getting started
 
 ```sh
-git clone https://github.com/auricvex/android-library-template.git my-lib
+git clone https://github.com/auricvex-labs/android-library-template.git my-lib
 cd my-lib
 scripts/rename.sh my-lib com.example.mylib
 just setup
